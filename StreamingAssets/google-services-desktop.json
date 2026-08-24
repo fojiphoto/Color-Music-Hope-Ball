@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "848271301194",
+    "project_id": "edm-dancing",
+    "storage_bucket": "edm-dancing.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848271301194:android:780687cfe64d50deb0a4b3",
+        "android_client_info": {
+          "package_name": "it.haystudio.dancingbeat2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "848271301194-umd90f3kt6pkgedmu4uasm5meu1qdkpt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXqeThpTg9AEaVkRurU2kuQj9XMF2oQq8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "848271301194-umd90f3kt6pkgedmu4uasm5meu1qdkpt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "848271301194-2d85tftuc2qu63afjavjh9v4anf2tv5p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "it.haystudio.dancingbeat"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
